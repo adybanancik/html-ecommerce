@@ -1,0 +1,25 @@
+.nav-bar {
+
+  background-color: black;
+
+
+  &__pop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #A2A6B0;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: normal;
+  }
+
+  strong {
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: normal;
+  }
+
+
+
+}
